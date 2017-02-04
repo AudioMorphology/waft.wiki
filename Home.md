@@ -23,27 +23,16 @@ Now we need to tell avrdude to use the GPIO and we need to let it know what GPIO
 
 pi@raspberrypi avrdude-6.2/~ $ sudo nano /usr/local/etc/avrdude.conf
 
-Look for “linuxgpio” and you should see this section;
+Look for “linuxgpio” and make the following changes:
 
-#programmer
-#  id    = "linuxgpio";
-#  desc  = "Use the Linux sysfs interface to bitbang GPIO lines";
-#  type  = "linuxgpio";
-#  reset = ?;
-#  sck   = ?;
-#  mosi  = ?;
-#  miso  = ?;
-#;
-And change it to this;
-
-programmer
-  id    = "linuxgpio";
-  desc  = "Use the Linux sysfs interface to bitbang GPIO lines";
-  type  = "linuxgpio";
-  reset = 4;
-  sck   = 11;
-  mosi  = 10;
-  miso  = 9;
-;
+    programmer
+      id    = "linuxgpio";
+      desc  = "Use the Linux sysfs interface to bitbang GPIO lines";
+      type  = "linuxgpio";
+      reset = 4;
+      sck   = 11;
+      mosi  = 10;
+      miso  = 9;
+    ;
 
 
