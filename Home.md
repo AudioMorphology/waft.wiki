@@ -27,7 +27,7 @@ Now we need to tell avrdude to use the GPIO and we need to let it know what GPIO
 
     pi@raspberrypi avrdude-6.2/~ $ sudo nano /usr/local/etc/avrdude.conf
 
-Look for “linuxgpio” and make the following changes:
+Look for “linuxgpio” and uncomment the following section and add the GPIO Pin numbers:
 
     programmer
       id    = "linuxgpio";
