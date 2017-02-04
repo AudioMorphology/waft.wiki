@@ -1,3 +1,7 @@
+The following instructions came from a tutorial on Ozzmaker.com:
+
+http://ozzmaker.com/program-avr-using-raspberry-pi-gpio/ 
+
 ## Install AVR Dude
 
 To program the ATmega328P microcontroller for the Waft, you first need to install AVRDude as follows:
