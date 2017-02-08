@@ -39,4 +39,10 @@ Look for “linuxgpio” and uncomment the following section and add the GPIO Pi
       miso  = 9;
     ;
 
+### Setting the ATMega328p Fuses
 
+By default, an ATMega328p microcontroller will run using a simple internal RC clock at 1MHz. To configure the chip to run with an external 16MHz crystal oscillator, you have to reset a number of the internal fuses within the chip.
+
+You do this by issuing the following AVRDUDE command:
+
+    avrdude -c linuxgpio -p atmega328p -U lfuse:w:0xFF:m -U hfuse:w:0xDE:m -U efuse:w:0x05:m
