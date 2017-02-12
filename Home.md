@@ -46,3 +46,13 @@ By default, an ATMega328p microcontroller will run using a simple internal RC cl
 You do this by issuing the following AVRDUDE command:
 
     avrdude -c linuxgpio -p atmega328p -U lfuse:w:0xFF:m -U hfuse:w:0xDE:m -U efuse:w:0x05:m
+
+### Download VL618X and MCP4728 libraries
+
+First clone the Github repositories
+
+    https://github.com/pololu/vl6180x-arduino.git 
+    https://github.com/BenoitSchillings/mcp4728.git
+
+
+
