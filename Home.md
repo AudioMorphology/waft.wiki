@@ -54,5 +54,9 @@ First clone the Github repositories
     https://github.com/pololu/vl6180x-arduino.git 
     https://github.com/BenoitSchillings/mcp4728.git
 
+### Upload a compiled sketch to the atmega328p
 
+Replace the full path of the waft.cpp.hex file with the filename listed at the end of the compilation step within the Arduino IDE
+
+    sudo avrdude -c linuxgpio -p atmega328p -v -U flash:w:/tmp/build2578747766811209063.tmp/waft.cpp.hex
 
