@@ -54,9 +54,17 @@ First clone the Github repositories
     https://github.com/pololu/vl6180x-arduino.git 
     https://github.com/BenoitSchillings/mcp4728.git
 
+### Edit the ArduinoIDE Preferences file to specify the output location for compiled .hex files:
+
+    sudo nano /home/pi/.arduino/preferences.txt
+
+Add the following line (may as well keep it in alphabetical order):
+
+build.path=/home/pi/waft
+
 ### Upload a compiled sketch to the atmega328p
 
-Replace the full path of the waft.cpp.hex file with the filename listed at the end of the compilation step within the Arduino IDE
+When you compile the Sketch using the Sketch->Verify/Compile menu option, the compiled file waft.cpp.hex will be created in the waft directory, and can be uploaded to the Arduino using the following command:
 
-    sudo avrdude -c linuxgpio -p atmega328p -v -U flash:w:/tmp/build2578747766811209063.tmp/waft.cpp.hex
+    sudo avrdude -c linuxgpio -p atmega328p -v -U flash:w:waft.cpp.hex
 
