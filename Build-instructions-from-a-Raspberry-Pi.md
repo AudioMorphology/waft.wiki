@@ -1,3 +1,14 @@
+I found it convenient to develop the Arduino code using the ArduinoIDE installed on a Raspberry Pi, and to upload the resulting .hex file to the Arduino using AVRDude.
+
+In order to do this, you will need to connect the following pins from the Pi to the Arduino programming header:
+
+Pi Pin     Arduino
+21         1
+23         3
+19         4
+7          5
+GND        6
+
 The following instructions came from a tutorial on Ozzmaker.com:
 
 http://ozzmaker.com/program-avr-using-raspberry-pi-gpio/ 
