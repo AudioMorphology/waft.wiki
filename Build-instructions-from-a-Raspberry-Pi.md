@@ -71,7 +71,7 @@ First clone the Github repositories
 
 Add the following line (may as well keep it in alphabetical order):
 
-build.path=/home/pi/waft
+    build.path=/home/pi/waft
 
 ### Upload a compiled sketch to the atmega328p
 
