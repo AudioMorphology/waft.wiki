@@ -71,11 +71,11 @@ First clone the Github repositories
 
 Add the following line (may as well keep it in alphabetical order):
 
-    build.path=/home/pi/waft
+    build.path=/home/pi/build
 
 ### Upload a compiled sketch to the atmega328p
 
 When you compile the Sketch using the Sketch->Verify/Compile menu option, the compiled file waft.cpp.hex will be created in the waft directory, and can be uploaded to the Arduino using the following command:
 
-    sudo avrdude -c linuxgpio -p atmega328p -v -U flash:w:waft.cpp.hex
+    sudo avrdude -c linuxgpio -p atmega328p -v -U flash:w:/home/pi/build/waft.cpp.hex
 
