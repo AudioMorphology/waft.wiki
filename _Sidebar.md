@@ -1,5 +1,6 @@
 ## Table of Contents
 
-[Initial steps - Raspberry Pi configuration](Raspberry-Pi-configuration)
+[Build Instructions from a Raspberry Pi](Build-instructions-from-a-Raspberry-Pi)
 
 [Install and configure TSLIB](Install-and-configure-TSLIB)
+
