@@ -12,4 +12,7 @@ Waft generates two CV and two Gate outputs:
 * CV2 - a 4v Range, not quantised
 * Gate 1 - On if any object detected
 * gate 2 - On triggered by movement only
+
+In addition, a CV Input can be mixed with CV2, thus the Waft controller can be used to modulate a CV input.
+
  
