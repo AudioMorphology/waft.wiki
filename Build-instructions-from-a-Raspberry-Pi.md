@@ -58,7 +58,7 @@ You do this by issuing the following AVRDUDE command:
 
     avrdude -c linuxgpio -p atmega328p -U lfuse:w:0xFF:m -U hfuse:w:0xDE:m -U efuse:w:0x05:m
 
-### Download VL618X and MCP4728 libraries
+### Download VL6180x and MCP4728 libraries
 
 First clone the Github repositories
 
