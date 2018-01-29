@@ -4,3 +4,5 @@
 
 [Install the Arduino IDE](Install-the-Arduino-IDE)
 
+[Waft Front Panel](Waft-Front-Panel)
+
