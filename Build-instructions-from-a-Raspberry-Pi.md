@@ -13,9 +13,12 @@ Note the position of Pin 1 in the following footprint image from the Waft PCB an
 
 ![Arduino nano Footprint](https://farm5.staticflickr.com/4699/25484093027_c937a69bae_m.jpg)
 
+So the pin numbers look something like this, with the edge of the board downwards:
+
      246
      135
     -----
+
 The following instructions came from a tutorial on Ozzmaker.com:
 
 http://ozzmaker.com/program-avr-using-raspberry-pi-gpio/ 
