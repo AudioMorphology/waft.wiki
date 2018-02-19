@@ -53,7 +53,7 @@ This is available from a number of places on the web, including:
 
 Simplest is to clone the github version:
 
-    sudo git clone https://github.com/BenoitSchillings/mcp4728.git
+    git clone https://github.com/BenoitSchillings/mcp4728.git
 
 Find the location of the Arduino IDE local libraries by:
 
