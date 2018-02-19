@@ -6,6 +6,10 @@
 
     pi@raspberrypi ~ $ sudo git clone https://github.com/AudioMorphology/waft.git
 
+### Copy the mcp4728.h header file across:
+
+    sudo cp ../mcp4728/mcp4728.h mcp4728.h
+
 ### Open the project in the Arduino IDE
 
 * Start the Arduino IDE
