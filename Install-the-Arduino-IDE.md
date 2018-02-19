@@ -29,6 +29,13 @@ Add this somewhere near the end of the file:
     rpigpio.name=RPi GPIO
     rpigpio.protocol=linuxgpio 
 
+Overwrite the symlinks that come with the Arduino IDE
+
+    sudo ln -fs /opt/avrdude/bin/avrdude /usr/share/arduino/hardware/tools/avrdude
+    sudo ln -fs /opt/avrdude/etc/avrdude.conf /usr/share/arduino/hardware/tools/avrdude.conf
+
+### Compile the Waft sketch
+
 Open the Arduino IDE, then add the Adafruit VL6180x library
 
     Sketch->Include Library->manage Libraries
