@@ -74,3 +74,4 @@ _you do not need to add these to the project. That happens because they are incl
 
     Tools->Board:  click on Arduino Nano in the list
 
+Next: [Compile and upload the sketch](Compile-and-upload-the-Sketch)
