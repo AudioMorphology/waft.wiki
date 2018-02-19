@@ -19,11 +19,24 @@ So the pin numbers look something like this, with the edge of the board downward
      135
     -----
 
+### Install PuTTY client
+
+Waft sends informational and debug messages out over a serial connection, which is available on the single-pin header J2.
+
+In order to monitor these, you'll need to install a terminal Emulator on the Pi. 
+
+    sudo apt-get install putty
+
+PuTTY should then be available under the Internet menu on the Pi. You need to configure PuTTY to listen to serial comms at 9600 Baud on device /dev/ttyS0
+
+Note that you may need to run raspi-config and, in the Interfacing Options -> Serial section disable the login shell, but enable the serial comms hardware. 
+
+
+## Install AVR Dude
+
 The following instructions came from a tutorial on Ozzmaker.com:
 
 http://ozzmaker.com/program-avr-using-raspberry-pi-gpio/ 
-
-## Install AVR Dude
 
 To program the ATmega328P microcontroller for the Waft, you first need to install AVRDude as follows:
 
