@@ -4,5 +4,7 @@
 
 [Install the Arduino IDE](Install-the-Arduino-IDE)
 
+[Compile and Upload the Sketch](Compile-and-upload-the-Sketch)
+
 [Waft Front Panel](Waft-Front-Panel)
 
