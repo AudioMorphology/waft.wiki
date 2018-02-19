@@ -53,7 +53,7 @@ To program the ATmega328P microcontroller for the Waft, you first need to instal
 
 ### Enable linuxgpio in the avrdude source, make and then install;
 
-    pi@raspberrypi avrdude-6.2/~ $ ./configure – -enable-linuxgpio
+    pi@raspberrypi avrdude-6.2/~ $ ./configure --enable-linuxgpio
     pi@raspberrypi avrdude-6.2/~ $ make
     pi@raspberrypi avrdude-6.2/~ $ sudo make install
 
