@@ -1,14 +1,6 @@
-### Install the adafruit VL6180x libraries
-
-    pi@raspberrypi ~ $ sudo git clone https://github.com/adafruit/Adafruit_VL6180X.git
-
 ### Clone the Waft sourcecode from Github
 
     pi@raspberrypi ~ $ sudo git clone https://github.com/AudioMorphology/waft.git
-
-### Copy the mcp4728.h header file across:
-
-    sudo cp ../mcp4728/mcp4728.h mcp4728.h
 
 ### Open the project in the Arduino IDE
 
@@ -17,5 +9,15 @@
 * double-click on waft.ino to open it
 
 ### Compile the project
+
+Compile the waft.ino sketch by clicking on Sketch -> Verify/Compile
+
+Provided it compiles without error, the /home/pi/build directory should contain a number of files, including waft.cpp.hex
+
+### Upload a compiled sketch to the atmega328p
+
+When you compile the Sketch using the Sketch->Verify/Compile menu option, the compiled file waft.cpp.hex will be created in the waft directory, and can be uploaded to the Arduino using the following command:
+
+    sudo avrdude -c linuxgpio -p atmega328p -v -U flash:w:/home/pi/build/waft.cpp.hex
 
 
