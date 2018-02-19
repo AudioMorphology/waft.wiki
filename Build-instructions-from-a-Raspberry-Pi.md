@@ -73,26 +73,13 @@ Look for “linuxgpio” and uncomment the following section and add the GPIO Pi
       miso  = 9;
     ;
 
-### Setting the ATMega328p Fuses
+### Edit the ArduinoIDE Preferences file to specify the output location for compiled .hex files.
 
-By default, an ATMega328p microcontroller will run using a simple internal RC clock at 1MHz. To configure the chip to run with an external 16MHz crystal oscillator, you have to reset a number of the internal fuses within the chip.
+The exact path to the preferences.txt file you need to edit can be found by starting the Arduino IDE, then clicking on File -> Preferences and towards the bottom there will be a line that says _more preferences can be edited directly in the file_ the the full path to it will be listed. _*first close the Arduino IDE*- then open that file in a editor:
 
-You do this by issuing the following AVRDUDE command:
+    sudo nano /home/pi/.arduino15/preferences.txt
 
-    avrdude -c linuxgpio -p atmega328p -U lfuse:w:0xFF:m -U hfuse:w:0xDE:m -U efuse:w:0x05:m
-
-### Download VL6180x and MCP4728 libraries
-
-First clone the Github repositories
-
-    https://github.com/pololu/vl6180x-arduino.git 
-    https://github.com/BenoitSchillings/mcp4728.git
-
-### Edit the ArduinoIDE Preferences file to specify the output location for compiled .hex files:
-
-    sudo nano /home/pi/.arduino/preferences.txt
-
-Add the following line (may as well keep it in alphabetical order):
+Add the following line (may as well keep it in alphabetical order) this is where the Arduino IDE will write the compiled.hex files:
 
     build.path=/home/pi/build
 
