@@ -73,25 +73,3 @@ Look for “linuxgpio” and uncomment the following section and add the GPIO Pi
       miso  = 9;
     ;
 
-### Edit the ArduinoIDE Preferences file to specify the output location for compiled .hex files.
-
-The exact path to the preferences.txt file you need to edit can be found by starting the Arduino IDE, then clicking on File -> Preferences and towards the bottom there will be a line that says 
-
-_more preferences can be edited directly in the file_ 
-
-then the full path to it will be listed. 
-
-_**first close the Arduino IDE**_ then open that file in a editor:
-
-    sudo nano /home/pi/.arduino15/preferences.txt
-
-Add the following line (may as well keep it in alphabetical order) this is where the Arduino IDE will write the compiled.hex files:
-
-    build.path=/home/pi/build
-
-### Upload a compiled sketch to the atmega328p
-
-When you compile the Sketch using the Sketch->Verify/Compile menu option, the compiled file waft.cpp.hex will be created in the waft directory, and can be uploaded to the Arduino using the following command:
-
-    sudo avrdude -c linuxgpio -p atmega328p -v -U flash:w:/home/pi/build/waft.cpp.hex
-
