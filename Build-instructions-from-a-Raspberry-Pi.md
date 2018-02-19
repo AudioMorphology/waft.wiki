@@ -73,3 +73,4 @@ Look for “linuxgpio” and uncomment the following section and add the GPIO Pi
       miso  = 9;
     ;
 
+Next: [Install the Arduino IDE](Install-the-Arduino-IDE)
