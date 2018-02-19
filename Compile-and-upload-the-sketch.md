@@ -1,6 +1,8 @@
 ### Clone the Waft sourcecode from Github
 
-    pi@raspberrypi ~ $ sudo git clone https://github.com/AudioMorphology/waft.git
+_**Note:**_ just git clone, _**not**_ sudo git clone, otherwise it'll screw the file permissions!!
+
+    pi@raspberrypi ~ $ git clone https://github.com/AudioMorphology/waft.git
 
 ### Open the project in the Arduino IDE
 
