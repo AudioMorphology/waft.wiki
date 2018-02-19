@@ -32,3 +32,7 @@ So, the only Gerbers I needed to send to the fabrication plant were:
 - Front Solder Mask
 - Edge Cuts
 - NPTH Drill File
+
+![Waft Front Panel](https://farm5.staticflickr.com/4649/40355890251_39259536ac_m.jpg)
+
+![Front Panel Detail](https://farm5.staticflickr.com/4673/39644981544_964b5dac57_m.jpg)
