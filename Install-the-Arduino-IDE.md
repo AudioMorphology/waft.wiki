@@ -20,6 +20,15 @@ This will decompress it into a directory called something like arduino-1.8.5 cha
     cd arduino-1.8.5
     sudo ./install.sh
 
+### Add AVRDude as a 'programmer' to the Arduino IDE
+
+    sudo nano /usr/share/arduino/hardware/arduino/programmers.txt
+
+Add this somewhere near the end of the file:
+
+    rpigpio.name=RPi GPIO
+    rpigpio.protocol=linuxgpio 
+
 Open the Arduino IDE, then add the Adafruit VL6180x library
 
     Sketch->Include Library->manage Libraries
