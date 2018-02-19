@@ -44,6 +44,32 @@ Type VL6180x in the "filter your search" box
 
 Find the Adafruit library in the list, click on the 'more info' link then click Install
 
+### Add the mcp4728 library
+
+This is available from a number of places on the web, including:
+
+    http://code.google.com/p/neuroelec/downloads/detail?name=mcp4728_library-v1.3.zip
+    https://github.com/BenoitSchillings/mcp4728
+
+Simplest is to clone the github version:
+
+    sudo git clone https://github.com/BenoitSchillings/mcp4728.git
+
+Find the location of the Arduino IDE local libraries by:
+
+    * Open the Arduino IDE and click on File -> Preferences
+    * Note the Sketchbook Location path (eg /home/pi/Arduino)
+    * Close the Arduino IDE
+
+You then need to copy the mcp4728 directory _**including the mcp4728.h and mcp4728.cpp files**_ to the Arduino IDE Libraries folder. 
+
+When you re-open the Arduino IDE, make sure that, in the Sketch -> Include Library that the following two libraries are listed towards the bottom:
+
+    Adafruit_VL6180x
+    mcp4728
+
+_you do not need to add these to the project. That happens because they are included in the code_
+
 ### Set the board type to Arduino Nano
 
     Tools->Board:  click on Arduino Nano in the list
