@@ -76,10 +76,12 @@ Look for “linuxgpio” and uncomment the following section and add the GPIO Pi
 ### Edit the ArduinoIDE Preferences file to specify the output location for compiled .hex files.
 
 The exact path to the preferences.txt file you need to edit can be found by starting the Arduino IDE, then clicking on File -> Preferences and towards the bottom there will be a line that says 
+
 _more preferences can be edited directly in the file_ 
+
 then the full path to it will be listed. 
 
-_*first close the Arduino IDE*_ then open that file in a editor:
+_**first close the Arduino IDE**_ then open that file in a editor:
 
     sudo nano /home/pi/.arduino15/preferences.txt
 
