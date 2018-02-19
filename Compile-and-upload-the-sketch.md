@@ -14,11 +14,11 @@ _**Note:**_ just git clone, _**not**_ sudo git clone, otherwise it'll screw the 
 
 Compile the waft.ino sketch by clicking on Sketch -> Verify/Compile
 
-Provided it compiles without error, the /home/pi/build directory should contain a number of files, including waft.cpp.hex
+Provided it compiles without error, the /home/pi/build directory should contain a number of files, including waft.ino.hex
 
 ### Upload a compiled sketch to the atmega328p
 
-When you compile the Sketch using the Sketch->Verify/Compile menu option, the compiled file waft.cpp.hex will be created in the waft directory, and can be uploaded to the Arduino using the following command:
+When you compile the Sketch using the Sketch->Verify/Compile menu option, the compiled file waft.ino.hex will be created in the waft directory, and can be uploaded to the Arduino using the following command:
 
     sudo avrdude -c linuxgpio -p atmega328p -v -U flash:w:/home/pi/build/waft.cpp.hex
 
