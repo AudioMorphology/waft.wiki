@@ -1,3 +1,7 @@
+### Install the adafruit VL6180x libraries
+
+    pi@raspberrypi ~ $ sudo git clone https://github.com/adafruit/Adafruit_VL6180X.git
+
 ### Clone the Waft sourcecode from Github
 
     pi@raspberrypi ~ $ sudo git clone https://github.com/AudioMorphology/waft.git
