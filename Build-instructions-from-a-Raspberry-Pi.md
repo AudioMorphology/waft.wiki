@@ -9,7 +9,7 @@ In order to do this, you will need to connect the following pins from the Pi to 
     7          5
     GND        6
 
-Note the position of Pin 1 in the following footprint image from the Waft PCB and note that Pin 1 is opposite Pin 1:
+Note the position of Pin 1 in the following footprint image from the Waft PCB and note that Pin 2 is opposite Pin 1:
 
 ![Arduino nano Footprint](https://farm5.staticflickr.com/4699/25484093027_c937a69bae_m.jpg)
 
