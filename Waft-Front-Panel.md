@@ -1,4 +1,4 @@
-# Notes on the Front Panel gerbers
+### Notes on the Front Panel gerbers
 
 For the Waft front panel, I decided to try using PCBs as Front Panels. I had done this before using Aluminium base material, but I hadn't been happy with the white solder mask & black silk screen lettering.
 
