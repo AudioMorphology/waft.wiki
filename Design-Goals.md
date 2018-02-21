@@ -8,3 +8,17 @@ I hacked together a simple proof of concept on breadboard, and a video of that e
 
 Following that, I moved to strip board, and did a bit more work on the buffering and interface circuitry: [Second Prototype](https://vimeo.com/205761859)
 
+I wanted it to be simple to use and, for my own purposes, simple to develop, so I chose to base my hardware design around the widely-available (and cheap) Arduino Nano.
+
+The VL6180x chip itself is only available in a tiny SMD package, which is difficult for hobbyists to solder. But, fortunately, a number of small pre-populated boards are available (including the original one from Adafruit, which prompted this development).
+
+VL6180x boards are available from various different sources, but 3 stand out as being fairly similar in function & interface characteristics, though having very different pinouts:
+
+    * Adafruit
+    * Pololu
+    * eBay
+
+The eBay boards are the cheapest, coming in at around $5, though you tend to have to suffer the inevitable shipment delays from the Far East.
+
+With a bit of experimentation, I decided I could probably lay out the circuit boards so that they could accommodate any one of these boards, whilst leaving the actual VL6180x chip in approximately the same physical position on the board.
+
