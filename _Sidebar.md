@@ -1,5 +1,7 @@
 ## Table of Contents
 
+[Design Goals](Design-Goals)
+
 [Build Instructions](Build-instructions-from-a-Raspberry-Pi)
 
 [Install the Arduino IDE](Install-the-Arduino-IDE)
