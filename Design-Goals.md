@@ -14,13 +14,13 @@ The VL6180x chip itself is only available in a tiny SMD package, which is diffic
 
 VL6180x boards are available from various different sources, but 3 stand out as being fairly similar in function & interface characteristics, though having very different pinouts:
 
-    * Adafruit
-    * Pololu
-    * eBay
+    * [Adafruit](https://www.adafruit.com/product/3316)
+    * [Pololu](https://www.pololu.com/product/2489)
+    * [eBay](https://www.ebay.co.uk/sch/Sensors/181784/i.html?_from=R40&_nkw=VL6180x)
 
 The eBay boards are the cheapest, coming in at around $5, though you tend to have to suffer the inevitable shipment delays from the Far East.
 
-With a bit of experimentation, I decided I could probably lay out the circuit boards so that they could accommodate any one of these boards, whilst leaving the actual VL6180x chip in approximately the same physical position on the board.
+With a bit of experimentation, I decided I could probably lay out the circuit boards so that they could accommodate any one of these boards, whilst leaving the actual VL6180x chip in approximately the same physical position on the board. Neat, huh?
 
 In order to keep the component count low, and the hardware design simple, I opted for a couple of on-board jumpers to select functions that don't change very often, so are very much set-and-forget when the module is installed in a rack. These are:
 
