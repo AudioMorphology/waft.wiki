@@ -14,9 +14,9 @@ The VL6180x chip itself is only available in a tiny SMD package, which is diffic
 
 VL6180x boards are available from various different sources, but 3 stand out as being fairly similar in function & interface characteristics, though having very different pinouts:
 
-    * [Adafruit](https://www.adafruit.com/product/3316)
-    * [Pololu](https://www.pololu.com/product/2489)
-    * [eBay](https://www.ebay.co.uk/sch/Sensors/181784/i.html?_from=R40&_nkw=VL6180x)
+[Adafruit](https://www.adafruit.com/product/3316)
+[Pololu](https://www.pololu.com/product/2489)
+[eBay](https://www.ebay.co.uk/sch/Sensors/181784/i.html?_from=R40&_nkw=VL6180x)
 
 The eBay boards are the cheapest, coming in at around $5, though you tend to have to suffer the inevitable shipment delays from the Far East.
 
