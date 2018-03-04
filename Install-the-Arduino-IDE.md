@@ -1,6 +1,6 @@
 ### Manually install the Arduino IDE
 
-_**Do not use atp-get**_ to install the Arduino IDE, or you will end up with a very ancient version - some sort of licensing issue with raspberrypi.org prevents them from incluuding the latest version in the apt-get library. Instead, do the following:
+_**Do not use atp-get**_ to install the Arduino IDE, or you will end up with a very ancient version - some sort of licensing issue with raspberrypi.org prevents them from including the latest version in the apt-get library. Instead, do the following:
 
 Point the Pi web browser at:
 
