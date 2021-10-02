@@ -42,7 +42,7 @@ Add the following line (may as well keep it in alphabetical order) this is where
 
 Type VL6180x in the "filter your search" box
 
-Find the Adafruit library in the list, click on the 'more info' link then click Install
+Find the Adafruit library in the list, select the most recent version from the drop-down list on the right-hand side, then click Install/
 
 ### Add the mcp4728 library
 
