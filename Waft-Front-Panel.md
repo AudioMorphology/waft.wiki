@@ -33,6 +33,6 @@ So, the only Gerbers I needed to send to the fabrication plant were:
 - Edge Cuts
 - NPTH Drill File
 
-![Waft Front Panel](https://farm5.staticflickr.com/4649/40355890251_39259536ac_m.jpg)
+![Waft Front Panel](https://github.com/AudioMorphology/Resources/blob/main/waft%20front%20panel.JPG)
 
 ![Front Panel Detail](https://farm5.staticflickr.com/4673/39644981544_964b5dac57_m.jpg)
