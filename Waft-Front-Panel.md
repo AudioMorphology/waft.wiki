@@ -35,4 +35,4 @@ So, the only Gerbers I needed to send to the fabrication plant were:
 
 ![Waft Front Panel](https://github.com/AudioMorphology/Resources/blob/main/waft%20front%20panel%20sm.JPG)
 
-![Front Panel Detail](https://farm5.staticflickr.com/4673/39644981544_964b5dac57_m.jpg)
+![Front Panel Detail](https://github.com/AudioMorphology/Resources/blob/main/waft%20front%20panel%20detail%20sm.jpg)
